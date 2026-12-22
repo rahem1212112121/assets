@@ -1,0 +1,8 @@
+﻿{
+  "name": "Binance-Peg BSC-USD",
+  "symbol": "BSC-USD",
+  "type": "BEP20",
+  "decimals": 18,
+  "status": "active",
+  "id": "0x55d38c01a6156a2E2e5c4548d47324ff4a80c595"
+}
